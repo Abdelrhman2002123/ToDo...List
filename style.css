@@ -3,7 +3,7 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
-    font-family: cursive,Roboto, Cairo ,serif;
+    font-family: Roboto, Cairo ,serif;
 }
 :root{
     --color-text: #fff;
@@ -142,4 +142,5 @@ input , button{
     .todo-input{
         width: 280px;
     }
+
 }
